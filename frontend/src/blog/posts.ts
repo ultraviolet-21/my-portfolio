@@ -19,6 +19,12 @@ export function formatPostDate(dateStr: string): string {
 }
 
 export const posts: BlogPostMeta[] = [
+  {
+    slug: 'Daughter of the Deep',
+    title: 'Daughter of the Deep',
+    date: '2026-11-29',
+    excerpt: 'A review of Rick Riordan\'s Daughter of the Deep and an exploration of its scientific advances.',
+  },
   { 
     slug: 'Book Repository',
     title: 'Book Repository',
