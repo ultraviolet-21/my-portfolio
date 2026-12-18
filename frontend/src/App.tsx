@@ -10,7 +10,8 @@ import Resume from '../pages/Resume';
 import Projects from '../pages/Projects';
 import Blog from '../pages/Blog';
 import BlogPost from '../pages/BlogPost';
-import LeetcodeSolutions from '../pages/LeetcodeSolutions';
+import Resources from '../pages/Resources';
+import SocialMediaDesign from '../pages/SocialMediaDesign';
 
 export default function App() {
   return (
@@ -24,7 +25,9 @@ export default function App() {
             <Route path="/projects" element={<Projects />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
-            <Route path="/leetcode" element={<LeetcodeSolutions />} />
+            <Route path="/resources" element={<Resources />} />
+            <Route path="/resources/social-media" element={<SocialMediaDesign />} />
+            <Route path="/leetcode" element={<Resources />} />
           </Routes>
         </main>
         { <Footer /> }
